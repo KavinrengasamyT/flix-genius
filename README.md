@@ -1,17 +1,59 @@
-<<<<<<< HEAD
-# React + Vite
+# flix-genius — A Netflix-GPT Inspired Movie App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Welcome to **flix-genius** — a smart, visually rich movie browsing app inspired by Netflix’s interface. Built with React, styled using Tailwind CSS, and powered by Firebase authentication, this app delivers a seamless user experience and sets the foundation for integrating AI-driven features like GPT-powered search and recommendations.
 
-Currently, two official plugins are available:
+Think of it as Netflix, but smarter — clean UI and intelligent interactions.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## Expanding the ESLint configuration
+## Live Demo  
+https://flix-genius.vercel.app
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-=======
-# flix-genius
-AI-powered movie discovery app using React, Firebase, and Gemini AI
->>>>>>> 80b3a567368d7ad2a1e70382ab52728962343d22
+---
+
+## Key Features
+
+- User Authentication  
+  - Secure login and registration using Firebase  
+  - Google Sign-In enabled
+
+- Netflix-Inspired UI  
+  - Modern layout with horizontally scrollable movie sections  
+  - Dynamic hero section with background trailers and banners
+
+- Global State Management with Redux Toolkit  
+  - Efficient handling of authentication state and movie data
+
+- Real-time Movie Data via TMDB API  
+  - Access to trending, popular, top-rated, and upcoming movies
+
+- AI Integration (Coming Soon)  
+  - GPT-based movie search and natural language recommendation engine
+
+- Automatic Deployments  
+  - Hosted and continuously deployed on Vercel through GitHub integration
+
+---
+
+## Tech Stack
+
+- React (with Vite)
+- Redux Toolkit
+- Tailwind CSS
+- Firebase Authentication
+- TMDB API
+- Vercel
+
+
+
+
+
+## Getting Started
+
+Clone the repository:
+
+bash
+git clone https://github.com/your-username/flix-genius.git
+cd flix-genius
+npm install
+npm run dev
